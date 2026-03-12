@@ -1,0 +1,47 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(135deg,#ffe5ec,#ffb3b3);
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+nav {
+  margin-bottom: 15px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 10px 0;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ff4d6d;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+nav a:hover { color: #ff2a4d; }
+h1 { color: #ff4d6d; font-size: 30px; margin-bottom: 15px; }
+p { font-size: 18px; color: #555; }
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 12px;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+button:hover { transform: scale(1.05); background-color: #ff3b2e; }
+.result { font-size: 22px; margin: 20px 0; font-weight: bold; color: #1a73e8; }
+#quiz-container { background: #fff; padding: 25px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); margin-bottom: 20px; }
+.share { margin-top: 25px; display:none; }
+.share button { padding: 12px 25px; font-size: 16px; margin: 5px; border-radius: 10px; transition: 0.3s; }
+.share button:hover { transform: scale(1.1);}
+.share-facebook { background-color:#3b5998; color:white; }
+.share-twitter { background-color:#1da1f2; color:white; }
+.share-whatsapp { background-color:#25d366; color:white; }
+

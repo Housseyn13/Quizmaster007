@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuizMaster – الاختبار الأول</title>
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav>
+  <a href="index.html">🏆 اختبار 1</a> |
+  <a href="quiz2.html">🧠 اختبار 2</a> |
+  <a href="about.html">ℹ️ حول الموقع</a>
+</nav>
+
+<h1>QuizMaster – الاختبار الأول</h1>
+<div id="quiz-container">
+  <p id="question-text"></p>
+  <div id="answers"></div>
+</div>
+
+<div class="result" id="result"></div>
+
+<div class="share" id="share">
+  <p>🎉 شارك نتيجتك مع أصدقائك! 🔥</p>
+  <button class="share-facebook" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">Facebook</button>
+  <button class="share-twitter" onclick="window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent('جرب هذا الاختبار الممتع: '+window.location.href))">Twitter</button>
+  <button class="share-whatsapp" onclick="window.open('https://wa.me/?text='+encodeURIComponent('جرب هذا الاختبار الممتع: '+window.location.href))">WhatsApp</button>
+</div>
+
+<script src="js/questions.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
